@@ -17,6 +17,8 @@ Página web educativa, interactiva y responsive sobre emprendimiento digital.
 - Unidad 5: Tecnología y Desarrollo de Producto Digital
 - Unidad 6: Estrategias de Crecimiento y Escalabilidad
 - Unidad 7: Presentación de Proyectos y Elevator Pitch
+- Unidad 8: Retroalimentación-Pruebas
+- Unidad 9: Retroalimentación-Pruebas
 - Unidad 10: Emprendimiento Digital en la Práctica
 
 ## Funcionalidades
